@@ -1,5 +1,4 @@
 .env
-.env.bak
 __pycache__/
 *.pyc
 outputs_fake/
