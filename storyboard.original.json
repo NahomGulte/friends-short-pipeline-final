@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "title": "Pick Up Where We Left Off",
+    "logline": "Three college friends, scattered by work and life, meet again at their favourite coffee shop  called fillie and instantly fall back into laughter.",
+    "narration_language": "am",
+    "subtitle_language": "en",
+    "target_duration_s": 75
+  },
+  "style_block": "hand-painted gouache illustration, warm amber and teal palette, soft paper grain, gentle golden light, simple shapes, subject centered with space around it, no text or lettering in the image",
+  "characters": [
+    {
+      "id": "me",
+      "description": "black T-shirt, green backpack, short dark hair ",
+      "consent_ref": "self",
+      "reference_photos" :["me.jpg"]
+    },
+    {
+      "id": "joo",
+      "description": "round glasses, hair in a clean cut, tall",
+      "consent_ref": "consent-001",
+      "reference_photos" :["joo.jpg"]
+    },
+    {
+      "id": "eyoba",
+      "description": "denim jacket, red tote bag, short",
+      "consent_ref": "consent-002",
+      "reference_photos" :["eyoba.jpg"]
+    }
+  ],
+   "places": [
+    {
+      "id": "fili",
+      "description": "a well known coffee shop called Filli found around Mexico which is a typical but classy coffee shop",
+      "reference_photos" :"refs_private/filli.jpg"
+    },
+   
+    {
+      "id": "dorm1",
+      "description": "a over crowded typical habeshan university dorm with a bunk bed",
+      "reference_photos" :"refs_private/dorm1.jpg"
+    },
+     {
+      "id": "dorm2",
+      "description": "there dorm mates laying on their bunk bed and talking to each other catching up and making the time to connect in a busy class and study schedule",
+      "reference_photos" :"refs_private/dorm2.jpg"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "duration_s": 8,
+      "reason": "Establish where the friendship began: a campus freshmen Dorm, three bags, three cups.",
+      "shot_size": "wide",
+      "characters": [],
+      "keyframe": {
+        "prompt": "an over crowded dorm(1:26 people) on a university campus at Mekelle University, a green backpack, a red tote bag and a denim jacket left on it, big 2 dor cupboards beside them, long soft shadows",
+        "seed": 1101
+      },
+      "motion": {
+        "prompt": "slow gentle push in, leaves drifting, warm light shimmering",
+        "camera": "push_in",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ከዓመታት በፊት፣ በዩኒቨርሲቲ ግቢ ውስጥ በአንድ በጣም በተጨናነቀ ዶርም ውስጥ  ሦስታችን ተገናኘ።",
+        "subtitle_en": "Years ago, on one campus dorm , the three of us met.",
+        "style": "warm, calm, unhurried, like telling a story to a friend"
+      },
+      "music_cue": {
+        "intensity": "low",
+        "note": "music enters softly, plucked strings, nostalgic"
+      }
+    },
+    {
+      "id": "s02",
+      "duration_s": 8,
+      "reason": "Show the original bond: shared laughter, shown from behind so faces are never needed.",
+      "shot_size": "medium",
+      "characters": [
+        "me",
+        "joo",
+        "eyoba"
+      ],
+      "keyframe": {
+        "prompt": "three young friends seen from behind sitting  on top of a bottom bed of a bunk bed, one with round glasses and green backpack, one with mustard scarf and high bun, one in denim jacket, heads tilted back laughing, golden hour",
+        "seed": 1102
+      },
+      "motion": {
+        "prompt": "shoulders shake with laughter, slight sway, soft breeze in hair, camera static",
+        "camera": "static",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ያን ጊዜ ሳቃችን ከትምህርት ቤቱ ደወል ይበልጥ ይጮህ ነበር።",
+        "subtitle_en": "Back then our laughter was louder than the school bell.",
+        "style": "warm, a hint of a smile in the voice"
+      },
+      "music_cue": {
+        "intensity": "medium",
+        "note": "gentle lift, a light rhythm joins"
+      }
+    },
+    {
+      "id": "s03",
+      "duration_s": 8,
+      "reason": "Time passing: the group chat goes unread. Phone screen shows shapes only, never real text.",
+      "shot_size": "insert",
+      "characters": [],
+      "keyframe": {
+        "prompt": "a phone lying on a desk beside a laptop and a cold coffee cup, screen glowing with a pile of unread message bubbles shown as blank rounded shapes, dim evening light",
+        "seed": 1103
+      },
+      "motion": {
+        "prompt": "phone screen pulses softly as new bubbles appear, camera slow tilt down",
+        "camera": "tilt_down",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ከዚያ ሥራ መጣ፣ ኑሮ መጣ። የቡድናችን መልዕክቶች ሳይነበቡ ተከመሩ።",
+        "subtitle_en": "Then work came, and life came. Our group messages piled up unread.",
+        "style": "softer, a little wistful"
+      },
+      "music_cue": {
+        "intensity": "low",
+        "note": "thins out, slower, cooler tone"
+      }
+    },
+    {
+      "id": "s04",
+      "duration_s": 9,
+      "reason": "Life pulled them apart: three separate busy worlds in three panels.",
+      "shot_size": "wide",
+      "characters": [
+        "me",
+        "joo",
+        "eyoba"
+      ],
+      "keyframe": {
+        "prompt": "triptych of three separate windows at night, left a person with round glasses at a laptop, middle a person with mustard scarf and high bun on a call, right a person in denim jacket hurrying with a red tote bag, cool blue tones with one warm lamp in each",
+        "seed": 1104
+      },
+      "motion": {
+        "prompt": "slow pull out, small movements in each panel, lights flicker gently",
+        "camera": "pull_out",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ሁላችንም በየራሳችን ሩጫ ውስጥ ገባን። «በኋላ እደውላለሁ» የዘወትር ቃላችን ሆነ።",
+        "subtitle_en": "We each ran our own race. 'I'll call you later' became our favourite line.",
+        "style": "quiet, slightly tired, honest"
+      },
+      "music_cue": {
+        "intensity": "low",
+        "note": "sparse, one lonely note"
+      }
+    },
+    {
+      "id": "s05",
+      "duration_s": 7,
+      "reason": "The effort to reconnect: one message breaks the silence.",
+      "shot_size": "close",
+      "characters": [],
+      "keyframe": {
+        "prompt": "close-up of a hand holding a buzzing phone, a single warm glowing message bubble shown as a blank rounded shape, soft amber light spilling on the fingers, shallow depth of field",
+        "seed": 1105
+      },
+      "motion": {
+        "prompt": "phone vibrates slightly, warm glow grows, camera slow push in",
+        "camera": "push_in",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ግን ሁልጊዜ ከመካከላችን አንዱ ይጽፋል፦ «ቅዳሜ ነፃ ናችሁ?» በእርግጥ!",
+        "subtitle_en": "But one of us always writes: 'Free on Saturday?'",
+        "style": "bright, hopeful"
+      },
+      "music_cue": {
+        "intensity": "medium",
+        "note": "warmth returns, strings swell gently"
+      }
+    },
+    {
+      "id": "s06",
+      "duration_s": 9,
+      "reason": "The reunion at the favourite coffee shop: three cups meeting.",
+      "shot_size": "wide",
+      "characters": [
+        "me",
+        "joo",
+        "eyoba"
+      ],
+      "keyframe": {
+        "prompt": "cozy Ethiopian coffee shop interior with a small round table, three hands raising three small coffee cups to touch in the centre, one hand with a mustard scarf cuff, one denim sleeve, one green backpack strap visible, warm amber light",
+        "seed": 1106
+      },
+      "motion": {
+        "prompt": "cups touch, steam rises, gentle camera push in",
+        "camera": "push_in",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ወደ ምንወደው ቡና ቤት እንገናኛለን። ሦስት ስኒዎች ይነካካሉ።",
+        "subtitle_en": "We meet at our favourite coffee shop. Three cups touch.",
+        "style": "warm and smiling"
+      },
+      "music_cue": {
+        "intensity": "medium",
+        "note": "full warm theme returns"
+      }
+    },
+    {
+      "id": "s07",
+      "duration_s": 9,
+      "reason": "Emotional peak and the inside joke: the podcast no one ever records.",
+      "shot_size": "medium_close",
+      "characters": [
+        "me",
+        "joo",
+        "eyoba"
+      ],
+      "keyframe": {
+        "prompt": "three friends laughing hard around a coffee shop table, heads thrown back, a small toy microphone stand and a phone propped up like a podcast recorder in the middle of the table, warm golden light, painterly stylised faces",
+        "seed": 1107
+      },
+      "motion": {
+        "prompt": "shoulders shake with laughter, one hand slaps the table, cups wobble slightly, camera static",
+        "camera": "static",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "«ይህ ውይይት ፖድካስት ይሆን ነበር!» እንላለን፣ እና እንደገና በሳቅ እንፈርሳለን።",
+        "subtitle_en": "'This conversation should be a podcast!' we say, and fall apart laughing again.",
+        "style": "playful, laughing, energetic"
+      },
+      "music_cue": {
+        "intensity": "high",
+        "note": "peak of the theme, lively rhythm"
+      }
+    },
+    {
+      "id": "s08",
+      "duration_s": 9,
+      "reason": "Gentle landing: months apart, yet nothing changed between them.",
+      "shot_size": "extreme_wide",
+      "characters": [
+        "me",
+        "joo",
+        "eyoba"
+      ],
+      "keyframe": {
+        "prompt": "three small silhouettes walking away together down a street at dusk, arms around each other, laughing, warm lanterns glowing, sky amber fading to teal",
+        "seed": 1108
+      },
+      "motion": {
+        "prompt": "figures slowly walk away from camera, lanterns glow, camera static",
+        "camera": "static",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ወራት ቢያልፉም፣ ትናንት እንደተለያየን እንቀጥላለን። ወዳጅነት እንዲህ ነው።",
+        "subtitle_en": "Months may pass, yet we continue as if we parted yesterday. That is friendship.",
+        "style": "slow, warm, resolved"
+      },
+      "music_cue": {
+        "intensity": "low",
+        "note": "theme resolves and fades under the end card"
+      }
+    }
+  ],
+  "music": {
+    "caption": "warm nostalgic acoustic instrumental, fingerpicked guitar, soft strings, light hand percussion, gentle and uplifting, intimate cafe feeling",
+    "bpm": 84,
+    "key": "G major",
+    "duration_s": 60,
+    "instrumental": true,
+    "candidates": 3
+  },
+  "end_card": {
+    "text": "Made with AI. A film about my friends, with their consent.",
+    "duration_s": 3
+  }
+}

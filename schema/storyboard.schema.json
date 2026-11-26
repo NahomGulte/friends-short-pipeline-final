@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Heritage Short storyboard",
+  "description": "The contract between every pipeline stage. Each stage reads this file and writes its own output.",
+  "type": "object",
+  "required": ["meta", "style_block", "characters", "shots", "music", "end_card"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["title", "logline", "narration_language", "target_duration_s"],
+      "properties": {
+        "title": { "type": "string" },
+        "logline": { "type": "string" },
+        "narration_language": { "type": "string", "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$" },
+        "subtitle_language": { "type": "string", "default": "en" },
+        "keyframe_model": { "enum": ["flux-2-klein", "flux-2-klein-cf", "flux-1-schnell"], "description": "Default keyframe backend for shots that do not set keyframe.model." },
+        "target_duration_s": { "type": "number", "minimum": 60, "maximum": 90 }
+      }
+    },
+    "style_block": {
+      "type": "string",
+      "minLength": 20,
+      "description": "Appended verbatim to every keyframe prompt so the look never drifts."
+    },
+    "characters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "description", "consent_ref"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "description": { "type": "string", "description": "2-3 distinctive items, not facial detail." },
+          "reference_photos": { "type": "array", "items": { "type": "string" }, "description": "Photos of this person, relative to refs_private/ (git-ignored). Needs consent for a realistic likeness." },
+          "consent_ref": { "type": "string", "description": "Entry id in ETHICS.md. Required: no consent, no character." }
+        }
+      }
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "description"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "description": { "type": "string" },
+          "photos": { "type": "array", "items": { "type": "string" }, "description": "Paths relative to refs_private/. Photos of places only." }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": ["id", "duration_s", "reason", "shot_size", "keyframe", "motion", "narration", "music_cue"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^s[0-9]{2}$" },
+          "duration_s": { "type": "number", "minimum": 3, "maximum": 12 },
+          "reason": { "type": "string", "minLength": 10, "description": "Why this shot exists, in one sentence." },
+          "shot_size": { "enum": ["extreme_wide", "wide", "medium", "medium_close", "close", "insert"] },
+          "characters": { "type": "array", "items": { "type": "string" } },
+          "keyframe": {
+            "type": "object",
+            "required": ["prompt", "seed"],
+            "properties": {
+              "prompt": { "type": "string" },
+              "seed": { "type": "integer", "minimum": 0 },
+              "refs": { "type": "array", "items": { "type": "string" }, "description": "Character or place ids whose reference photos condition this keyframe. Omit to use the reference photos of the shot's characters; [] for none." },
+              "model": { "enum": ["flux-2-klein", "flux-2-klein-cf", "flux-1-schnell"], "default": "flux-2-klein", "description": "flux-2-klein runs on Kaggle and can use reference photos; flux-1-schnell runs on Cloudflare and is text-only." }
+            }
+          },
+          "motion": {
+            "type": "object",
+            "required": ["prompt", "camera", "fallback"],
+            "properties": {
+              "prompt": { "type": "string", "description": "Motion and camera only. The image already holds the subject." },
+              "camera": { "enum": ["static", "push_in", "pull_out", "pan_left", "pan_right", "tilt_up", "tilt_down"] },
+              "fallback": { "enum": ["ken_burns", "hold"] },
+              "seed": { "type": "integer", "minimum": 0 }
+            }
+          },
+          "narration": {
+            "type": "object",
+            "required": ["text", "subtitle_en"],
+            "properties": {
+              "text": { "type": "string", "description": "Spoken line in the narration language." },
+              "subtitle_en": { "type": "string", "maxLength": 400, "description": "English subtitle. Long lines are split into timed 2-line chunks at assembly." },
+              "style": { "type": "string", "description": "Plain-language TTS style instruction." }
+            }
+          },
+          "music_cue": {
+            "type": "object",
+            "required": ["intensity", "note"],
+            "properties": {
+              "intensity": { "enum": ["silent", "low", "medium", "high"] },
+              "note": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "required": ["caption", "bpm", "key", "duration_s", "instrumental", "candidates"],
+      "properties": {
+        "caption": { "type": "string", "description": "Style, mood, instruments, texture. No tempo or key here." },
+        "bpm": { "type": "integer", "minimum": 40, "maximum": 200 },
+        "key": { "type": "string" },
+        "duration_s": { "type": "number", "minimum": 30, "maximum": 90 },
+        "instrumental": { "type": "boolean" },
+        "candidates": { "type": "integer", "minimum": 1, "maximum": 8 }
+      }
+    },
+    "end_card": {
+      "type": "object",
+      "required": ["text", "duration_s"],
+      "properties": {
+        "text": { "type": "string" },
+        "duration_s": { "type": "number", "minimum": 2, "maximum": 4 }
+      }
+    }
+  }
+}

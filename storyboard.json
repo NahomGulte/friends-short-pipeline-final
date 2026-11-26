@@ -1,0 +1,419 @@
+{
+  "meta": {
+    "title": "Picking Up Where We Left Off",
+    "logline": "Three friends whose bond began at Mekelle University navigate graduation, work and distance, then keep finding their way back to the same conversations, laughter and coffee at Filli.",
+    "narration_language": "am",
+    "subtitle_language": "en",
+    "target_duration_s": 82,
+    "keyframe_model": "flux-2-klein-cf"
+  },
+  "style_block": "Photorealistic live-action cinematic realism, not illustration, not animation, not painterly. Create believable Ethiopian male characters using the supplied private reference photographs as strict identity references. Preserve each person's recognizable face, facial proportions, complexion, hairline, hairstyle and other visible identifying features across every shot. Do not blend identities or invent replacement faces. Natural human anatomy, realistic hands, subtle facial expressions, credible eye contact and physically plausible movement. Contemporary cinematic drama, 2.39:1 widescreen composition, 24 fps film look, natural lens depth of field, restrained film grain, soft highlight roll-off, rich but realistic skin tones, warm amber practical lights balanced with muted teal shadows. The university memories feel sunlit, youthful and nostalgic; the post-graduation scenes feel busier and slightly cooler; the Filli reunion returns to warm, intimate light. Keep wardrobe and character appearance consistent within each timeline. Use visual storytelling rather than on-screen text. No generated captions, logos, watermarks, fake signage or legible phone messages.",
+  "characters": [
+    {
+      "id": "me",
+      "description": "The narrator and one of the three friends. Use the supplied reference photograph as the strict identity source. Keep his recognizable facial identity consistent. Previously described wearing a black T-shirt and carrying a green backpack; use these as recurring university-era visual identifiers where appropriate. Present-day wardrobe should look natural and contemporary.",
+      "consent_ref": "self",
+      "reference_photos": [
+        "me.jpg"
+      ]
+    },
+    {
+      "id": "eyoba",
+      "description": "The narrator's longtime friend Eyob. Use the supplied reference photograph as the strict identity source. Keep his recognizable facial identity consistent. Previously described wearing a denim jacket and carrying a red tote bag; use these as recurring university-era visual identifiers where appropriate. Do not assign him another character's hairstyle or clothing.",
+      "consent_ref": "consent-002",
+      "reference_photos": [
+        "eyoba.jpg"
+      ]
+    },
+    {
+      "id": "joo",
+      "description": "Jo, Eyob's first-year dorm mate who later becomes the third member of the close friendship. Use the supplied reference photograph as the strict identity source. Keep his recognizable facial identity consistent. Previously described as tall, with round glasses and a neat haircut; retain these features where visible.",
+      "consent_ref": "consent-001",
+      "reference_photos": [
+        "joo.jpg"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "mekelle_university",
+      "description": "Mekelle University campus in northern Ethiopia. Recreate a believable university environment with local architectural details, courtyards, walkways, student activity and the surrounding highland atmosphere. Do not invent readable institutional signage."
+    },
+    {
+      "id": "dorm1",
+      "description": "A crowded Ethiopian university student dormitory: lived-in room, metal bunk bed, simple cupboards, books, bags, clothes and personal belongings. It should feel authentic, modest and busy rather than staged.",
+      "photos": [
+        "dorm1.jpg"
+      ]
+    },
+    {
+      "id": "dorm2",
+      "description": "A familiar university dorm room where the three friends sit on or beside a bunk bed, talk, study, joke and play PC games together. Preserve the intimate, ordinary student-life atmosphere.",
+      "photos": [
+        "dorm2.jpg"
+      ]
+    },
+    {
+      "id": "fili",
+      "description": "The friends' favourite Filli coffee shop around the Mexico area. A classy but comfortable contemporary coffee shop with warm interior lighting, coffee service, tables and a relaxed place to sit for a long conversation. Use the supplied photo as the location reference; do not substitute a different identifiable branch or invent exact architectural details.",
+      "photos": [
+        "filli.jpg"
+      ]
+    },
+    {
+      "id": "bus_station",
+      "description": "A busy Ethiopian intercity bus ticket area in the early morning, with a queue of travellers, ticket counter, bags and buses. Keep it grounded and observational."
+    },
+    {
+      "id": "church",
+      "description": "A respectful exterior or courtyard view of an Ethiopian Orthodox church on a Sunday morning. Avoid fabricated religious text or inaccurate ceremonial details."
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "duration_s": 7,
+      "reason": "Introduce the two friends before their friendship: they know each other's faces from high school but have not formed a close connection.",
+      "shot_size": "wide",
+      "characters": [
+        "me",
+        "eyoba"
+      ],
+      "keyframe": {
+        "prompt": "Photorealistic cinematic memory of two Ethiopian teenage male students at a high school in northern Ethiopia, based on the supplied identity references and preserving their distinct faces. They pass each other in a school courtyard among other students; they recognize one another but do not stop to talk. Natural school uniforms only if consistent with the reference context, otherwise understated student clothing. Late-afternoon sun, observational composition, authentic school environment, no readable signs, no posed smiles, realistic human proportions.",
+        "seed": 2101
+      },
+      "motion": {
+        "prompt": "Students move naturally through the courtyard; the two friends briefly notice each other while passing in opposite directions. Keep faces stable and movement subtle.",
+        "camera": "pan_right",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "እኔና ኤዮብ ከሁለተኛ ደረጃ ጀምሮ እንተዋወቅ ነበር። ግን በጥልቀት አንነጋገርም ነበር፤ እርስ በርሳችን ማን እንደሆንን ብቻ እናውቅ ነበር።",
+        "subtitle_en": "Eyob and I had known each other since high school, but we never really talked. We simply knew who the other person was.",
+        "style": "reflective, conversational, nostalgic"
+      },
+      "music_cue": {
+        "intensity": "low",
+        "note": "Begin with a restrained nostalgic acoustic motif and gentle ambience."
+      }
+    },
+    {
+      "id": "s02",
+      "duration_s": 7,
+      "reason": "Show that even after preparatory school and being assigned to the same department at Mekelle University, they still kept separate social circles.",
+      "shot_size": "wide",
+      "characters": [
+        "me",
+        "eyoba"
+      ],
+      "keyframe": {
+        "prompt": "Photorealistic cinematic scene at a preparatory school transitioning visually to Mekelle University campus. The same two young Ethiopian men, identities matching their reference photos, are in the same broad student environment but with separate groups of friends. They are visible in the same frame at a distance, not yet close. Authentic northern Ethiopian campus atmosphere, natural daylight, documentary-like realism, no text or signage.",
+        "seed": 2102
+      },
+      "motion": {
+        "prompt": "A gentle visual transition from preparatory school walkway to university campus; students cross frame naturally while the two men remain with their separate groups.",
+        "camera": "pan_right",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ከዚያም በመሰናዶ ትምህርት ቤት አብረን ቆየን። በመጨረሻም ሁለታችንም መቀሌ ዩኒቨርሲቲ በአንድ ዲፓርትመንት ተመደብን፤ እያንዳንዳችን ግን የራሳችን ጓደኞች ነበሩን።",
+        "subtitle_en": "We also went to the same preparatory school. Eventually, we were assigned to the same department at Mekelle University, but we still had our own separate groups of friends.",
+        "style": "matter-of-fact, reflective"
+      },
+      "music_cue": {
+        "intensity": "low",
+        "note": "Continue the understated theme; add a light sense of anticipation."
+      }
+    },
+    {
+      "id": "s03",
+      "duration_s": 7,
+      "reason": "The summer training after first year creates the first real opportunity for the narrator and Eyob to become friends through mutual high-school friends.",
+      "shot_size": "medium",
+      "characters": [
+        "me",
+        "eyoba"
+      ],
+      "keyframe": {
+        "prompt": "Photorealistic cinematic summer training gathering in Ethiopia. The same two young men from the reference photos sit with a small group of mutual friends from high school. They have begun talking comfortably for the first time; a spontaneous smile and shared laugh mark the beginning of a friendship. Realistic casual student clothing, sunlit outdoor training venue, natural candid body language, no staged group portrait.",
+        "seed": 2103
+      },
+      "motion": {
+        "prompt": "The group chats naturally; the narrator and Eyob turn toward each other, exchange a comment and share a genuine first laugh. Maintain identity consistency.",
+        "camera": "push_in",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "የመጀመሪያ ዓመታችንን ከጨረስን በኋላ በበጋ ስልጠና ላይ ከቀድሞ የሁለተኛ ደረጃ ጓደኞቻችን ጋር ተገናኘን። እዚያ ነው እኔና ኤዮብ በእውነት ጓደኛ መሆን የጀመርነው።",
+        "subtitle_en": "After our first year, summer training brought us together with old high-school friends. That was when Eyob and I finally began to become real friends.",
+        "style": "warm, gently amused"
+      },
+      "music_cue": {
+        "intensity": "medium",
+        "note": "Let the main nostalgic melody begin to open up."
+      }
+    },
+    {
+      "id": "s04",
+      "duration_s": 7,
+      "reason": "Show the shared Sunday school background as one of the things that helped the narrator and Eyob connect.",
+      "shot_size": "medium",
+      "characters": [
+        "me",
+        "eyoba"
+      ],
+      "keyframe": {
+        "prompt": "Respectful photorealistic Sunday morning scene outside an Ethiopian Orthodox church. The same narrator and Eyob identities are present together, walking and talking after a service or Sunday-school gathering. Keep religious details authentic and understated; no invented sacred writing, no exaggerated ritual. Soft morning light, calm candid expressions, cinematic naturalism.",
+        "seed": 2104
+      },
+      "motion": {
+        "prompt": "The two friends walk side by side at an easy pace, talking quietly; subtle natural movement in clothing and background people.",
+        "camera": "pan_right",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ከኤዮብ ጋር ብዙ የሚያመሳስሉን ነገሮች ነበሩ። ሁለታችንም የኢትዮጵያ ኦርቶዶክስ ቤተክርስቲያን የእሁድ ትምህርት ተማሪዎች ነበርን።",
+        "subtitle_en": "Eyob and I had a lot in common. We had both been Sunday-school students in the Ethiopian Orthodox Church.",
+        "style": "sincere, personal"
+      },
+      "music_cue": {
+        "intensity": "low",
+        "note": "A gentle, reflective passage; avoid imposing religious music."
+      }
+    },
+    {
+      "id": "s05",
+      "duration_s": 8,
+      "reason": "Recreate the early-morning bus-ticket queue before returning to Mekelle for second year; introduce Jo as Eyob's first-year dorm mate.",
+      "shot_size": "wide",
+      "characters": [
+        "me",
+        "eyoba",
+        "joo"
+      ],
+      "keyframe": {
+        "prompt": "Photorealistic cinematic early-morning Ethiopian intercity bus ticket queue. The narrator and Eyob, identities matched to their reference photos, stand with travel bags in a long line waiting for tickets to Mekelle. Jo, matching his own reference photo and recognizable round glasses and neat haircut, joins them; he is Eyob's former first-year dorm mate. Cool dawn light, visible breath-like morning atmosphere only if natural, buses and travellers in background, documentary realism, no readable ticket text or invented logos.",
+        "seed": 2105
+      },
+      "motion": {
+        "prompt": "The queue slowly advances; one friend checks the line while another holds the travel bags. Jo approaches and joins them. Keep the three faces distinct and stable.",
+        "camera": "pan_left",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ሁለተኛ ዓመት ለመጀመር ወደ መቀሌ ለመመለስ ጉዞ አቀድን። ትኬት እንዳያልቅብን ጠዋት በጣም ቀድመን ተነስተን ወረፋ እንይዝ ነበር። እዚያም ነው ጆ ወደ ታሪካችን የገባው።",
+        "subtitle_en": "We planned our trip back to Mekelle for second year. To make sure tickets didn't sell out, we got up very early and queued. That was when Jo entered our story.",
+        "style": "storytelling, lightly humorous"
+      },
+      "music_cue": {
+        "intensity": "medium",
+        "note": "Build momentum and a feeling that the group is coming together."
+      }
+    },
+    {
+      "id": "s06",
+      "duration_s": 8,
+      "reason": "The three arrive in Mekelle and begin the inseparable university years: studying, eating, church and everyday campus life.",
+      "shot_size": "wide",
+      "characters": [
+        "me",
+        "eyoba",
+        "joo"
+      ],
+      "keyframe": {
+        "prompt": "Photorealistic cinematic arrival at Mekelle University. Three young Ethiopian male friends, each matching his own reference identity, walk together across campus with travel bags after arriving for the academic year. Follow with a composition suggesting their shared daily routine: campus walkway, books in hand, relaxed conversation and genuine friendship. Consistent faces, realistic student clothing and local campus atmosphere, late-afternoon golden light.",
+        "seed": 2106
+      },
+      "motion": {
+        "prompt": "The three friends walk together across campus, talking and smiling naturally. A subtle montage-like transition suggests studying, sharing a meal and walking to church without changing their identities.",
+        "camera": "pan_right",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ከዚያ ቀን ጀምሮ እስክንመረቅ ድረስ ሶስታችን የማንነጣጠል ጓደኞች ሆንን። አብረን እንማር፣ እንበላ፣ ወደ ቤተክርስቲያን እንሄድ ነበር።",
+        "subtitle_en": "From that day until graduation, the three of us became inseparable. We studied together, ate together and went to church together.",
+        "style": "fond, affectionate"
+      },
+      "music_cue": {
+        "intensity": "medium",
+        "note": "The friendship theme becomes fuller and more uplifting."
+      }
+    },
+    {
+      "id": "s07",
+      "duration_s": 7,
+      "reason": "Capture the specific dorm memories: sitting on a bunk bed, talking, studying and playing Halo on a PC.",
+      "shot_size": "medium",
+      "characters": [
+        "me",
+        "eyoba",
+        "joo"
+      ],
+      "keyframe": {
+        "prompt": "Photorealistic intimate university dorm scene based on the supplied dorm reference photo. Three young Ethiopian male friends matching their individual identity references sit casually on and beside a metal bunk bed in a modest, lived-in student room. A desktop computer or laptop is set up for a PC game session reminiscent of Halo, but show no copyrighted game title or recognizable game artwork on screen. Books, notebooks, simple cupboards and personal bags create an authentic student dorm. Natural joking, relaxed expressions, warm practical room light.",
+        "seed": 2107,
+        "refs": [
+          "me",
+          "eyoba",
+          "joo",
+          "dorm2"
+        ]
+      },
+      "motion": {
+        "prompt": "One friend reacts to the game, another laughs and the third leans forward to comment. Small natural gestures, believable hands and facial expressions; no exaggerated cartoon reactions.",
+        "camera": "push_in",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ከአንዳችን ዶርም ውስጥ በተደራራቢ አልጋ ላይ ተቀምጠን እናወራ ነበር። አንዳንዴ በኮምፒውተር ሃሎ እንጫወት ነበር። ቀላል የሚመስሉት እነዚያ ጊዜያት የማይረሱ ትዝታዎች ሆኑ።",
+        "subtitle_en": "We would sit on the bunk bed in one another's dorm rooms and talk. Sometimes we played Halo on the computer. Those ordinary moments became unforgettable memories.",
+        "style": "intimate, amused, nostalgic"
+      },
+      "music_cue": {
+        "intensity": "high",
+        "note": "Add a playful rhythmic lift under the dorm memories."
+      }
+    },
+    {
+      "id": "s08",
+      "duration_s": 7,
+      "reason": "Close the university chapter with graduation, then show the shift into work and Jo's extra semester.",
+      "shot_size": "wide",
+      "characters": [
+        "me",
+        "eyoba",
+        "joo"
+      ],
+      "keyframe": {
+        "prompt": "Photorealistic cinematic graduation memory of the same three Ethiopian male friends in simple graduation gowns, standing together after the ceremony at Mekelle University. Their faces must match their separate reference photos exactly. A genuine group moment, proud but understated. Compose the image so it can transition into a later-life scene: one friend returning to university for an additional semester while the other two move into working life. No fake certificates, no invented university logo, no readable text.",
+        "seed": 2108
+      },
+      "motion": {
+        "prompt": "The friends share a brief celebratory moment for a graduation photograph; transition gently to separate daily routines, with Jo back in a university setting and the other two at work.",
+        "camera": "pull_out",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "በመጨረሻ ተመረቅን። ከዚያ በኋላ ጆ ለአንድ ሴሚስተር ወደ ዩኒቨርሲቲ ተመለሰ፤ እኔና ኤዮብ ደግሞ ስራ ጀመርን። ጊዜያችን መገደብ ጀመረ።",
+        "subtitle_en": "Eventually, we graduated. Jo returned to university for one more semester, while Eyob and I started working. Our time became much more limited.",
+        "style": "bittersweet, restrained"
+      },
+      "music_cue": {
+        "intensity": "low",
+        "note": "Let the arrangement thin out as the story moves into adulthood."
+      }
+    },
+    {
+      "id": "s09",
+      "duration_s": 7,
+      "reason": "Show how the Telegram group and Jo's calls keep the friendship active and turn busy schedules into planned meetups.",
+      "shot_size": "close",
+      "characters": [
+        "me",
+        "eyoba",
+        "joo"
+      ],
+      "keyframe": {
+        "prompt": "Photorealistic cinematic close-up of a smartphone on a work desk beside keys and a coffee cup. The phone shows a generic messaging group interface with three friends coordinating a meetup, but all message text and names must be abstract, blurred or unreadable; do not reproduce the Telegram logo or interface exactly. In soft background reflections, suggest three separate busy adult lives. Warm light begins to return.",
+        "seed": 2109
+      },
+      "motion": {
+        "prompt": "A phone lights up with a new group notification; a hand picks it up, reads the message and begins typing. Cut or visually imply a call from Jo arranging a meetup.",
+        "camera": "push_in",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ስለዚህ የቴሌግራም ግሩፕ ፈጠርን፤ ቀጠሮ ለማውጣትና ዜና ለመለዋወጥ። ብዙ ጊዜ ጆ ይደውልና ኤዮብ በዚህ ሳምንት ነፃ ነው፣ አንተስ? ይለኛል።",
+        "subtitle_en": "So we created a Telegram group to keep in touch and plan meetups. Most of the time, Jo calls and says, 'Eyob is free this week. How about you?'",
+        "style": "warm, lightly playful"
+      },
+      "music_cue": {
+        "intensity": "medium",
+        "note": "Bring back the central theme with a hopeful pulse."
+      }
+    },
+    {
+      "id": "s10",
+      "duration_s": 7,
+      "reason": "Deliver the emotional payoff at Filli: coffee, snacks, catching up, laughter, the podcast joke and the meaning of friendship.",
+      "shot_size": "wide",
+      "characters": [
+        "me",
+        "eyoba",
+        "joo"
+      ],
+      "keyframe": {
+        "prompt": "Photorealistic cinematic present-day reunion at the friends' favourite Filli coffee shop around Mexico, using the supplied Filli location photo as the environment reference. The same three adult Ethiopian male friends, with faces strictly matching their own reference photos, sit around a cafe table with three coffees and a few snacks. They are mid-conversation, laughing naturally and teasing one another. Include a subtle podcast joke: one friend gestures as if holding an imaginary microphone while the others laugh; no actual podcast studio is required. Classy but comfortable cafe interior, warm amber practical lighting, realistic coffee cups, candid expressions, shallow depth of field, premium live-action film still.",
+        "seed": 2110,
+        "refs": [
+          "me",
+          "eyoba",
+          "joo",
+          "fili"
+        ]
+      },
+      "motion": {
+        "prompt": "Coffee is placed on the table; the friends lean in, trade jokes and burst into genuine laughter. One playfully gestures with an imaginary microphone. End with a warm shared look between the three, then a gentle cinematic pull-back. Keep faces stable and laughter physically natural.",
+        "camera": "pull_out",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ዛሬ ስንገናኝ ብዙ ጊዜ በሜክሲኮ አካባቢ ወዳለው ፊሊ እንሄዳለን። ቡና እና ቀለል ያለ ምግብ እናዝዛለን፤ እናወራለን፣ እንቀልዳለን፣ እስክንተነፍስ ድረስ እንስቃለን። አንድ ቀን ፖድካስት ብንከፍት ሰዎች ያዳምጡን ነበር ብለን እንቀልዳለን፤ የኤዮብ ቤትም ተስማሚ ነው እንላለን። መሳሪያ ብቻ ይቀራል!",
+        "subtitle_en": "These days, when we meet, we usually go to Filli around Mexico. We order coffee and snacks, catch up, tease each other and laugh until we can hardly breathe. We even joke that people would listen if we started a podcast, and that Eyob's home would be perfect. We just need the equipment!",
+        "style": "joyful, intimate, conversational"
+      },
+      "music_cue": {
+        "intensity": "high",
+        "note": "Bring the full warm theme to its emotional peak, then resolve gently."
+      }
+    },
+    {
+      "id": "s11",
+      "duration_s": 7,
+      "reason": "End on the central message: friendship is making time, and every reunion continues the conversation where it stopped.",
+      "shot_size": "extreme_wide",
+      "characters": [
+        "me",
+        "eyoba",
+        "joo"
+      ],
+      "keyframe": {
+        "prompt": "Photorealistic cinematic final image of the same three adult Ethiopian male friends leaving the Filli coffee shop together at golden hour, walking side by side with relaxed familiarity. Their identities remain recognizable and consistent with their reference photos. A natural candid moment, one friend lightly puts an arm around another's shoulder. Warm city evening atmosphere around Mexico, no readable signs, emotionally satisfying but not melodramatic, wide film composition with negative space for a separate end card.",
+        "seed": 2111,
+        "refs": [
+          "me",
+          "eyoba",
+          "joo",
+          "fili"
+        ]
+      },
+      "motion": {
+        "prompt": "The three friends walk away together, still talking and smiling. Camera slowly pulls back and lets them become smaller in the frame; fade to black for the end card.",
+        "camera": "pull_out",
+        "fallback": "ken_burns"
+      },
+      "narration": {
+        "text": "ወዳጅነት ሁልጊዜ አብሮ መሆን አይደለም። ሕይወት ቢበዛብንም ለእርስ በርሳችን ጊዜ ማግኘት ነው። ስንገናኝ ግን ከቆምንበት መቀጠል።",
+        "subtitle_en": "Friendship isn't about being together all the time. It's about making time for each other, even when life gets busy. And when we meet again, we pick up right where we left off.",
+        "style": "sincere, warm, resolved"
+      },
+      "music_cue": {
+        "intensity": "low",
+        "note": "Resolve the main theme and fade naturally into the end card."
+      }
+    }
+  ],
+  "music": {
+    "caption": "Original warm nostalgic cinematic instrumental, fingerpicked acoustic guitar, soft strings, subtle hand percussion and a restrained Ethiopian tonal flavour without imitating a specific existing song. Begin intimate and reflective, grow into a joyful friendship theme during university memories, thin out during the busy post-graduation period, then return warmly for the Filli reunion and resolve gently. No vocals.",
+    "bpm": 84,
+    "key": "G major",
+    "duration_s": 79,
+    "instrumental": true,
+    "candidates": 3
+  },
+  "end_card": {
+    "text": "Picking Up Where We Left Off",
+    "duration_s": 3
+  }
+}

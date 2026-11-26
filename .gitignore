@@ -1,0 +1,10 @@
+.env
+.env.bak
+__pycache__/
+*.pyc
+outputs_fake/
+refs_private/
+outputs/klein_job/
+outputs/wan_job/
+runs_fake.jsonl
+.DS_Store
